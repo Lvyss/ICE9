@@ -35,7 +35,7 @@ export const TEAM = [
 
 export const PROJECTS = [
   {
-    title: "TANAHKU — Kartu Saran Konservasi Lahan",
+    title: "TANAHKU — Kartu Saran Konservasi Lahan (Proyek Industri)",
     desc: "Alat bantu web untuk penyuluh dan petani lereng Bumiaji, Kota Batu. Enam pilihan sederhana tentang kondisi lahan diubah menjadi kartu saran konservasi satu halaman: tingkat risiko, skor, dan maksimal tiga langkah tindakan termurah. Bisa dicetak A4 atau dikirim lewat WhatsApp.",
     img: "img/tanahku.png",
     tags: ["React", "Design Thinking", "UI/UX", "Vercel"],
