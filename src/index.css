@@ -18,6 +18,11 @@
 
 html { scroll-behavior: smooth; }
 
+:where(a:any-link, button, [tabindex="0"]):focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
 body {
   font-family: 'Inter', system-ui, sans-serif;
   background-color: var(--bg-base);

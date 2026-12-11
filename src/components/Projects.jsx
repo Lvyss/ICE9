@@ -4,7 +4,7 @@ import { IconArrow } from "../icons";
 
 function ProjectCard({ project, delay, onOpen }) {
   const ref = useReveal();
-  const isInternal = project.internal === "tanahku";
+  const isInternal = Boolean(project.internal);
 
   const handleClick = (e) => {
     if (isInternal) {
