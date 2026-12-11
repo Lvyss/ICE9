@@ -41,7 +41,7 @@ export const PROJECTS = [
   {
     title: "CBT-INKLUSIF — Aplikasi Ujian Aksesibel Tunanetra",
     desc: "Perancangan aplikasi computer-based test yang dapat dijalankan sepenuhnya lewat papan ketik, pembaca layar NVDA/JAWS, maupun suara bawaan. Dilengkapi halaman orientasi, 11 pintasan Alt+Shift, rumus MathML, mode kontras tinggi, dan lolos 6/6 uji tugas Playwright serta kontras WCAG 2.2.",
-    img: "cbt-inklusif/gambar-4.5-mathml.jpg",
+    img: "cbt-inklusif/cover-cbt-inklusif.jpg",
     tags: ["WCAG 2.2", "Design Thinking", "UI/UX", "Aksesibilitas"],
     href: "#cbt-inklusif",
     internal: "cbt-inklusif",

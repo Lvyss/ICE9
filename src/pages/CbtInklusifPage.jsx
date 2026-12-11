@@ -246,8 +246,8 @@ export default function CbtInklusifPage({ onBack }) {
 
         {/* Hero showcase */}
         <Figure
-          file="gambar-4.5-mathml.jpg"
-          caption="Tampilan utama CBT Inklusif: lembar soal MathML, panel nomor soal berlabel non-warna, dan panel transkrip suara langsung"
+          file="cover-cbt-inklusif.jpg"
+          caption="Cover proyek CBT Inklusif — Ujian berbasis komputer yang dapat dikerjakan mandiri oleh peserta tunanetra"
         />
 
         {/* Ringkasan metrik uji */}
